@@ -1,6 +1,6 @@
 # Installing Python on Windows
 * Download the latest version for Windows
-    * https://www.python.org/ftp/python/3.7.0/python-3.7.0.exe
+    *  https://www.python.org/ftp/python/3.7.4/python-3.7.4-amd64.exe
 
 * Open the downloaded installer
 
